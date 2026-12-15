@@ -16,7 +16,7 @@ The catalogue repository presents the EDIH, work package 3 and every published e
 | `AAAA-short-title` | One repository per example, named after the year of the original prototype (e.g. `2026-analyse-appels-commerciaux`) |
 | `prototype-template` | Common template from which each example is derived |
 
-Code is published under the [EUPL-1.2](https://interoperable-europe.ec.europa.eu/collection/eupl) unless a repository states otherwise. Each tagged version is archived on Zenodo with its own DOI.
+Code is published under the [EUPL-1.2](https://interoperable-europe.ec.europa.eu/collection/eupl) unless a repository states otherwise.
 
 ## Consortium
 
